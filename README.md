@@ -7,7 +7,7 @@
 ### 1. Identificación del Equipo Ágil
 * **Grupo de Trabajo N°:** Skibidi-01
 * **Integrantes de Ingeniería:**
-* **[DESARROLLADOR 1] (Líder):** Ricardo Antonio Álvarez Montenegro | GitHub: @Pepi3660
+* **[DESARROLLADOR 1] (Líder):** Ricardo Antonio Álvarez Montenegro | GitHub: @dev-richt
 * **[DESARROLLADOR 2] (Colaborador):** Walter Alexei Amador Jiron | GitHub: @WalterJiron
 
 ---
@@ -78,5 +78,5 @@ _Respuesta:_
 ---
 
 ### 5. Hito 4: Enlaces de Gobernanza y Solicitudes de Integración
-* **Pull Request de Menú (`feat/menu-principal`):** `https://github.com/Pepi3660/apexpay-dashboard/pull/2`
-* **Pull Request de Footer (`feat/footer`):** `https://github.com/Pepi3660/apexpay-dashboard/pull/1`
+* **Pull Request de Menú (`feat/menu-principal`):** `https://github.com/dev-richt/apexpay-dashboard/pull/2`
+* **Pull Request de Footer (`feat/footer`):** `https://github.com/dev-richt/apexpay-dashboard/pull/1`
